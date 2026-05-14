@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Art Gallery</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <h1>Online Art Gallery</h1>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Banner Section -->
+    <section id="hero" class="hero-banner">
+      <div class="hero-content">
+        <h2>Discover Stunning Digital Art</h2>
+        <p>
+          Explore unique digital creations from talented artists around the world.
+        </p>
+        <button>Explore Gallery</button>
+      </div>
+    </section>
+
+    <!-- Artwork Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <h2>Artwork Gallery</h2>
+
+      <!-- JS will inject artwork cards here -->
+      <div id="gallery-container"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <h2>About Us</h2>
+      <p>
+        Our Online Art Gallery showcases modern digital artworks, photography,
+        vector illustrations, and 3D creations from creative artists worldwide.
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2>Contact</h2>
+      <p>Email: info@onlineartgallery.com</p>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 Online Art Gallery. All rights reserved.</p>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script type="module" src="script.js"></script>
+<!-- Artwork Details Modal -->
+<div id="art-modal" class="modal hidden">
+
+  <!-- Modal Backdrop -->
+  <div class="modal-overlay"></div>
+
+  <!-- Modal Content -->
+  <div class="modal-content">
+
+    <!-- Close Button -->
+    <button id="close-modal" class="close-modal-btn">
+      &times;
+    </button>
+
+    <!-- Dynamic Content Gets Injected Here -->
+    <div id="modal-body"></div>
+
+  </div>
+</div>
+<!-- Filter Buttons -->
+<div class="filter-buttons">
+
+  <button class="filter-btn active" data-category="All">
+    All
+  </button>
+
+  <button class="filter-btn" data-category="3D">
+    3D
+  </button>
+
+  <button class="filter-btn" data-category="Vector">
+    Vector
+  </button>
+
+  <button class="filter-btn" data-category="Photography">
+    Photography
+  </button>
+
+  <button class="filter-btn" data-category="Illustration">
+    Illustration
+  </button>
+
+  <button class="filter-btn" data-category="Abstract">
+    Abstract
+  </button>
+
+</div>
+</body>
+</html>
